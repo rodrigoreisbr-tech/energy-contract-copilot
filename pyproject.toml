@@ -1,0 +1,34 @@
+[project]
+name = "energy-contract-copilot"
+version = "0.1.0"
+description = "Grounded Q&A agent over the BC Hydro Electric Tariff: hybrid retrieval, LangGraph agent, MCP server and automated evals."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2",
+    "openai>=1.40",
+    "rank-bm25>=0.2.2",
+    "numpy>=1.26",
+    "pypdf>=4.0",
+    "mcp>=1.2",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+copilot = "copilot.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/copilot"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
