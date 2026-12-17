@@ -162,4 +162,4 @@ The tariff is a public document published by BC Hydro and accepted by the BC Uti
 
 ---
 
-Built by [Rodrigo Reis](https://www.linkedin.com/in/rodrigoreisbr/), Head of IT | Data & AI. Licensed under MIT.
+Built by [Rodrigo Reis](https://www.linkedin.com/in/rodrigoreisbr/), Head of IT | Data & AI. Licensed under MIT. · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/)
