@@ -7,7 +7,7 @@ sdk: gradio
 app_file: app.py
 pinned: false
 license: mit
-short_description: Grounded Q&A over the BC Hydro Electric Tariff, with citations
+short_description: Grounded Q&A over the BC Hydro tariff, with citations
 ---
 
 Grounded answers about the BC Hydro Electric Tariff, with a citation for every claim and a refusal when the document does not say.

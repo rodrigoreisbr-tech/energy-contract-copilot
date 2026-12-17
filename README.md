@@ -8,6 +8,8 @@ An AI agent over the official [BC Hydro Electric Tariff](https://www.bchydro.com
 ![python](https://img.shields.io/badge/python-3.11-blue)
 ![langgraph](https://img.shields.io/badge/agent-LangGraph-1f6feb)
 ![mcp](https://img.shields.io/badge/MCP-server-6e40c9)
+[![demo](https://img.shields.io/badge/demo-live-0f7b4f)](https://rodrigoreisbr-tech.github.io/energy-contract-copilot/)
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97-Space-ffcc4d)](https://huggingface.co/spaces/rodrigoreisbr-tech/energy-contract-copilot)
 
 ```text
 $ copilot ask "I moved into a rental and my bill is overdue. What fees can BC Hydro add?"
@@ -23,6 +25,8 @@ Customer is the spouse of the former Customer ...
 ```
 
 ## Demo
+
+**Try it:** [live demo page](https://rodrigoreisbr-tech.github.io/energy-contract-copilot/) · [Hugging Face Space](https://huggingface.co/spaces/rodrigoreisbr-tech/energy-contract-copilot) (recorded answers from the latest eval run, with citations linked to the tariff PDF).
 
 ![demo](docs/demo.gif)
 
