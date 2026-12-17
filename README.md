@@ -22,6 +22,17 @@ Customer is the spouse of the former Customer ...
 5005 ms | US$ 0.00152 | 1 retrieval pass(es)
 ```
 
+## Demo
+
+![demo](docs/demo.gif)
+
+The demo in [`demo/app.py`](demo/app.py) shows answers recorded in the latest eval run at zero cost, and answers new questions live only when an API key is set, under a daily and per-visit cap.
+
+```bash
+uv pip install -e . gradio
+python demo/app.py
+```
+
 ## Why this exists
 
 I lead IT, data and AI at an energy management company in Brazil, where we validate transmission invoices and energy contracts for our clients. The hard part of putting AI on regulated documents is not getting an answer: it is **getting an answer you can trust, prove and pay for**. This project shows the pattern I use in production, on a public document anyone can check:
