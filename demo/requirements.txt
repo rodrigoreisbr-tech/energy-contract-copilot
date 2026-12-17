@@ -1,7 +1,2 @@
 gradio>=5.0
-langgraph>=0.2
-openai>=1.40
-rank-bm25>=0.2.2
-numpy>=1.26
-pypdf>=4.0
-python-dotenv>=1.0
+energy-contract-copilot @ git+https://github.com/rodrigoreisbr-tech/energy-contract-copilot.git

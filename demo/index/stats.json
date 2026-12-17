@@ -1,0 +1,7 @@
+{
+  "pages": 261,
+  "chunks": 370,
+  "embed_model": "text-embedding-3-small",
+  "embed_tokens": 88347,
+  "embed_cost_usd": 0.0018
+}

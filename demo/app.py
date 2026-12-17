@@ -20,11 +20,28 @@ HERE = Path(__file__).resolve().parent
 for candidate in (HERE / "src", HERE.parent / "src"):
     if candidate.exists():
         sys.path.insert(0, str(candidate))
+RAW = "https://raw.githubusercontent.com/rodrigoreisbr-tech/energy-contract-copilot/main/demo/"
+
+
+def _fetch(name: str, dest: Path) -> None:
+    """On Hugging Face Spaces the index and examples come from the GitHub repo, so the Space stays 3 files."""
+    if not dest.exists():
+        import urllib.request
+
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(RAW + name, dest)
+
+
 if "COPILOT_DATA_DIR" not in os.environ:
     for candidate in (HERE / "data", HERE.parent / "data"):
         if (candidate / "index" / "chunks.jsonl").exists():
             os.environ["COPILOT_DATA_DIR"] = str(candidate)
             break
+    else:
+        for name in ("chunks.jsonl", "vectors.npy", "stats.json"):
+            _fetch(f"index/{name}", HERE / "data" / "index" / name)
+        os.environ["COPILOT_DATA_DIR"] = str(HERE / "data")
+_fetch("examples.json", HERE / "examples.json")
 
 PDF_URL = ("https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/corporate/"
            "tariff-filings/electric-tariff/bchydro-electric-tariff.pdf")
