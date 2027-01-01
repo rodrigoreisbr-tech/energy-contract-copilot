@@ -1,2 +1,2 @@
-gradio>=5.0
+gradio>=6.34.0
 energy-contract-copilot @ git+https://github.com/rodrigoreisbr-tech/energy-contract-copilot.git
